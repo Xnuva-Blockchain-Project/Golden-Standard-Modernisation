@@ -4,7 +4,7 @@
 
 | Existing network | Selected future identity | Roman denomination |
 |---|---|---|
-| Europa (ERA) | Aurzola (AUZV) | Aureus |
+| Aurzola (AUZV) / Europa (ERA) | Aurzola (AUZV) | Aureus |
 | Tao Revival (TAO) | Denzuve (DZUV) | Denarius |
 | Zeus (ZUS) | Sestovi (SEZQ) | Sestertius |
 | XNUVA (XNUV) | Duprezo (DPZE) | Dupondius |
@@ -35,6 +35,8 @@ This repository is the canonical engineering handbook and evidence *index* for t
 
 ## Programme sequencing — 27 November 2026
 
+**28 November 2026 amendment (supersedes conflicting sequencing below):** Denzuve v0.9.0-alpha experimental prerelease is published; non-critical Denzuve work is frozen and production remains HOLD. Aurzola is now the immediate full production release target because legacy Europa instability affects wallet accounting, nodes, treasury and explorer reliability. Internal experimental builds are intermediate checkpoints. Complete all applicable Golden Standard production gates, including historical continuity, treasury/explorer qualification, independent network testing, sustained operation and rollback before separate approval of release or live-node cutover. No monetary or mainnet RandomX activation approval is implied. Duprezo, Sestovi and Asveru retain their experimental milestone targets; subsequent sequencing otherwise remains unchanged.
+
 The project will first modernise and qualify pre-releases for all five currencies, then advance them individually to full releases. Denzuve (DZUV) is first, followed immediately by Aurzola (AUZV). Duprezo (DPZE, formerly XNUVA) is third, followed by the two hybrid PoW/PoS currencies, Sestovi (SEZQ) and Asveru (ASVR), whose relative order remains provisional. This prioritises Aurzola's operational urgency and reuse of the existing modern XNUVA core and RandomX foundation, while deferring the additional PoS integration complexity. Existing working functionality must be preserved and independently qualified. AMLToken Revival remains outside this programme in stasis.
 
 ### Stage 1 — Qualified transition pre-releases
@@ -51,8 +53,8 @@ Reliability first. Release second.
 
 | Coin | History and tests | RandomX migration status |
 |---|---|---|
-| Denzuve (DZUV) / TAO Revival | [Engineering register](coins/TAOX/README.md) | Experimental regtest qualification, **release HOLD** |
-| Europa (ERA) | [ERA](coins/ERA/README.md) · [historical observations](coins/ERA/history.md) | Not yet qualified under this checklist |
+| Denzuve (DZUV) / TAO Revival | [Engineering register](coins/TAOX/README.md) | Experimental v0.9.0-alpha published; **production HOLD** |
+| Europa (ERA) | [ERA](coins/ERA/README.md) · [historical observations](coins/ERA/history.md) | Full production release target; qualification OPEN |
 | Zeus (ZUS) | [ZUS](coins/ZUS/README.md) · [historical observations](coins/ZUS/history.md) | Not yet qualified under this checklist; PoW **and** PoS |
 | Hopium (HOPE) | [HOPE](coins/HOPE/README.md) · [historical observations](coins/HOPE/history.md) | Not yet qualified under this checklist |
 | XNUVA | [XNUVA](coins/XNUVA/README.md) · [historical observations](coins/XNUVA/history.md) | Existing RandomX operations require separate review |
