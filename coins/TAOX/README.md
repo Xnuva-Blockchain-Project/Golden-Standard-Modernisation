@@ -151,13 +151,34 @@ The final test completed at 21:42:04 UTC, before an unexpected reboot at approxi
 
 **Next session — 28 November target:** essential controlled-test experimental pre-release qualification, verified packaging and documented limitations; defer optional GUI mining and other non-fundamental enhancements. Publication requires applicable safety gates and explicit approval. Fresh final-build regression, historical chain and wallet compatibility, independent network/cross-machine and proxy qualification, sustained operation, resource review and rollback remain outstanding unless separately evidenced. No production wallet migration, mainnet activation or production release authorised. Following the experimental baseline, prioritise Aurzola modernisation; Sunday remains reserved for decentralised exchange research. See [programme sequencing](../../README.md#programme-sequencing--27-november-2026).
 
+## 28 November 2026 — Denzuve Transition Release 1 experimental publication (K21A–K21F3-R1)
+
+**Evidence status P (operator-reported scoped PASS). Experimental milestone published; production HOLD.** At 11:50:17 UTC the operator confirmed publication of [v0.9.0-alpha](https://github.com/Xnuva-Blockchain-Project/Denzuve/releases/tag/v0.9.0-alpha), marked prerelease, not draft, release ID 461514810. The published tag was fetched and reported to resolve to the qualified source commit `80e9c95592f1bc06565ce192aeba7f28edce1a49`.
+
+| Checkpoint | Scope and result |
+|---|---|
+| K21A–B | Clean tracked source baseline, matching remote, incremental committed candidate build, 12 executable checksums and 157 registered tests. Not a clean-room reproducibility build. |
+| K21CD / R1 | Two isolated local regtest nodes, Scrypt height 1, RandomX height 2, seed rollover height 18, maturity accounting height 25. Three RandomX suites rerun successfully; selftest and wrong-seed component evidence PASS. Initial payment blocked by absent fee estimates. |
+| K21CD-R2 | Explicit laboratory fee, confirmed 1 DZUV payment, backup/restore, spendable UTXO and controlled restart PASS. Both nodes reached height 26, hash `18253bc9656bd89f8973fae51fbcc89fa047da28a099a35b341176e0f256a143`. Total issuance and wallet accounting reconciled exactly at 1300 DZUV; discrepancy zero. |
+| K21E–F1 | Seven byte-identical application executables packaged for Linux x86-64; local dependency resolution, version smoke checks, archive extraction and supplementary licences verified. GUI version check is not full graphical runtime qualification. |
+| K21F2–F3 | Draft assets uploaded, licensing documentation supplemented, final archive downloaded and compared byte-for-byte. Operator explicitly approved publication. Older CLI lacked release edit support; recovered via REST API in K21F3-R1. |
+| K21F3-R1 | Operator reported public prerelease and source tag verified. No production deployment, mainnet activation or existing TAO node replacement. |
+
+**Final binary archive:** `denzuve-0.9.0-alpha-linux-x86_64-experimental.tar.gz`  
+**SHA-256:** `fb8272d1808c16bbcd18391d57b5213f31f8735a18c566a5389353dfffc0a307`  
+**Shared foundation pin:** `546a21488dc3a03588094b4e9bdff6535534bcef`; project-owned MIT licensing and scoped experimental distribution declaration [1f9bbe8](https://github.com/Xnuva-Blockchain-Project/Xnuva-RandomX-Engine/commit/1f9bbe8a01bc830c3e0ed51c26ccfe6d846af164). Third-party terms retained; independent comprehensive licensing review outstanding.
+
+**Development freeze:** Suspend non-critical Denzuve development at the published experimental baseline. Preserve the exact source, binaries, package, checksum and operator-local qualification/recovery evidence; do not publish private wallets or raw credentials. Prioritise Aurzola (ERA), then Duprezo, Sestovi and Asveru according to the programme sequencing; Sunday reserved for ExchangeTrade research. Existing live TAO nodes remain in situ until a separately qualified production release.
+
+**Limitations:** Cumulative 157/157 ledger combines successive builds; not a fresh final-build regression. Same-host regtest only, no independent sign-off. Historical chain replay, legacy wallet migration, real network/cross-machine and adversarial/proxy testing, 24–48h sustained operation, resource/security review, clean reproducible builds, graphical/platform qualification, treasury integration where applicable, rollback and remaining production gates remain open. Experimental package intended for isolated disposable regtest only. No production approval inferred.
+
 ## Completed / outstanding tests
 
 See [the 35-item RandomX register](../../randomx/checklist.md). It distinguishes reported PASS from O / blocked. The major remaining gates are real adversarial P2P presync/redownload; future-block propagation; wallet changes and reorg cases; full historic Tao chain and UTXO/wallet equivalence; clean release builds, 24–48h soak, rollback and independent review.
 
 ## Release decision
 
-**HOLD.** Experimental regtest successes do not justify mainnet RandomX activation. Any future activation requires a separately approved forward-only consensus plan.
+**Production HOLD; controlled experimental pre-release v0.9.0-alpha published on 28 November 2026.** Experimental regtest successes do not justify mainnet RandomX activation. Any future activation requires a separately approved forward-only consensus plan.
 
 **Status notation:** P = checkpoint-reported scoped PASS (review of underlying artefacts outstanding), V = independently verified and reviewed, O = open/not qualified, B = blocked/failed, N/A = independently justified and approved. Do not mark a test V solely from a conversation or copied log. Never transplant a pass from one coin to another.
 
