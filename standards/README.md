@@ -49,6 +49,24 @@ Adopted 2026-11-25 for Denzuve (DZUV), Aurzola (AUZV), Sestovi (SEZQ), Asveru (A
 
 Use logical coordinates consistently and verify high-DPI scaling, text fit, missing-art fallback, normal and isolated-test network labels, loading progress, cancellation and clean shutdown on each coin's actual candidate. Adapt the reference where required for toolkit compatibility or correctness; copying code or a successful compilation does not establish visual or functional qualification. This is a presentation standard, not permission to modify consensus, migrate wallets or deploy to production. All existing release gates remain in force.
 
+### Unified Roman heritage visual identity — 29 November 2026
+
+Adopted 2026-11-29: use the approved Aurzola golden Aureus-inspired splash artwork as the shared visual design reference for all five cryptocurrencies. Retain the existing common splash renderer requirements above (960 × 540 logical canvas, 16:9, dynamic version/network labels and readable startup status). The master artwork may have higher resolution; do not confuse image pixel dimensions with logical display dimensions.
+
+| Cryptocurrency | Roman inspiration | Colour palette | Distinctive graphics |
+|---|---|---|---|
+| Aurzola (AUZV) | Aureus | Rich gold and black | Laurel wreath and Colosseum |
+| Denzuve (DZUV) | Denarius | Silver and midnight blue | Roman temples and marble columns |
+| Sestovi (SEZQ) | Sestertius | Golden brass and burgundy | Roman eagle and triumphal arch |
+| Duprezo (DPZE) | Dupondius | Antique bronze and emerald green | Roman shield and aqueduct |
+| Asveru (ASVR) | As | Copper and charcoal | Roman fortress and oak leaves |
+
+Use a large metallic coin emblem on the left, classical Roman typography on the right, the coin name, CORE, ticker and consistent XNUVA Blockchain Project attribution. Vary the metal, palette, architecture and ornamental motifs to make the currencies immediately distinguishable. Create matching master emblems, application icons and Linux, Windows and macOS resources, with clearly distinguishable test-network icons. Preserve approved artwork and provenance, including checksums of source and derived assets, in each project's records. Confirm readability of the live startup panel, scaling and network indicators in the exact candidate.
+
+Aurzola's master emblem and splash design are approved as the visual reference; resource integration and runtime qualification remain open. Retain the existing artwork and artifacts in Denzuve v0.9.0-alpha; adopt the unified design at its next release, subject to independent qualification. Apply the design to Sestovi, Duprezo and Asveru during their respective rebranding programmes. Their artwork remains to be created and approved.
+
+This is a presentation-only decision. It does not authorise a release, mainnet activation, consensus or monetary change, or replacement of already published binaries. Existing independent qualification gates and programme sequencing remain unchanged.
+
 ## Modular localisation and branding preservation
 
 Adopted 2026-11-25. Maintain reusable localisation infrastructure in the independent [Localisation repository](https://github.com/Xnuva-Blockchain-Project/Localisation), with common language catalogues, coin-owned presentation identity and coin-specific extensions. Pin reviewed module versions for independent reproducible offline builds. Retain Qt TS/QM compatibility, inherited attribution, contexts, disambiguation, placeholders and language-specific plural forms. Reject conflicting keys and unreviewed translations; use correctly branded English fallback. Never perform blind runtime substitution. Identity metadata is presentation-only and must not control consensus, monetary arithmetic, wallet serialization, network ports or payment URI handling.
