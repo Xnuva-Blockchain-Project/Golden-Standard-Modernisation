@@ -22,6 +22,14 @@ The permanent [long-term independence standard](PROJECT_INDEPENDENCE_DECENTRALIS
 
 Adopted 2026-11-25: after each qualified transition, maintain independent project code, versioning and releases, with selective upstream security backports rather than routine Bitcoin Core rebases. See [GS-LS-001, section 6](PROJECT_INDEPENDENCE_DECENTRALISATION_LONG_TERM_SURVIVAL.md#6-independent-software-evolution-and-release-ownership). Existing release gates, chain continuity and transition scope remain unchanged.
 
+## Independent evolution reaffirmed — 29 November 2026
+
+[GS-LS-001 section 8](PROJECT_INDEPENDENCE_DECENTRALISATION_LONG_TERM_SURVIVAL.md#8-independent-evolution--reaffirmation-and-implementation-rule) confirms no future routine Bitcoin Core rebases or wholesale replacement. Review useful upstream features and security fixes selectively; document provenance, compatibility and qualification. The existing pinned transition foundation and release gates remain unchanged.
+
+## Mandatory operational resilience
+
+[GS-OPS-001](OPERATIONAL_RESILIENCE.md) requires GUI responsiveness under load and safe recovery after interrupted operation, simulated power loss, upgrades and database recovery. These are qualification obligations, not verified results.
+
 ## Deferred source identity and architectural independence — Transition Release 2
 
 Adopted 2026-11-26: complete the first transition releases of all five cryptocurrencies before implementing systematic internal source rebranding. See [GS-LS-001, section 7](PROJECT_INDEPENDENCE_DECENTRALISATION_LONG_TERM_SURVIVAL.md#7-source-identity-and-architectural-independence--transition-release-2) for the four-phase roadmap, migration scope, compatibility safeguards and per-coin qualification requirements. This is a deferred roadmap, not authorisation to rename current Transition Release 1 sources. Preserve upstream attribution and all existing release gates.

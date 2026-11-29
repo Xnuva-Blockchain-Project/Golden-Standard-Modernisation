@@ -136,3 +136,13 @@ For each independent release, record the project version and tag, source ancestr
 **Standing scope rule:** Transition Release 1 remains focused on functional reliability and qualification. Internal source-identity migration is deferred until all five modernisations have completed their first transition releases. This roadmap does not authorise any current source edits, production deployment, consensus activation or public release.
 
 **Evidence policy:** This standard adds obligations and tests; it does **not** certify any project or authorise deployment, monetary-policy change, consensus fork, new coin issuance or production cutover. All existing GSH reliability/release gates remain applicable.
+
+## 8. Independent evolution — reaffirmation and implementation rule
+
+**Adopted: 29 November 2026.** The operator reaffirmed that the XNUVA Blockchain Project will follow its own development road from now on. The existing pinned modernisation foundation remains available to complete the current transitions; there will be no routine future Bitcoin Core release rebases or wholesale replacement of project-owned source by a newer Bitcoin release. This clarifies section 6 and does not alter the current qualification sequence.
+
+Bitcoin Core releases and other relevant open-source projects remain research and security references, not the project's release roadmap. Review useful features, performance improvements, bug fixes, cryptographic improvements and security advisories on their merits. A version number or upstream adoption alone is not a reason to incorporate a change. Promptly assess security vulnerabilities and dependency support; prioritise applicable security fixes and document mitigations for fixes not adopted.
+
+For every selected improvement, record upstream project, commit or advisory, rationale, licence and attribution, local compatibility assessment, intended scope and test evidence. Prefer minimal reviewed adaptations or qualified shared modules. Record decisions to adopt, adapt, defer or reject; never silently inherit protocol defaults or change historical consensus. Independently qualify each exact integrated candidate, including negative tests, historical replay, wallet/ledger continuity, responsiveness, interrupted recovery and applicable network and sustained-operation gates.
+
+Maintain independent version numbers, release schedules, source ownership and module revisions for Aurzola, Denzuve, Sestovi, Asveru and Duprezo; the same principle applies to prospective Numoneta if separately qualified for revival. Preserve upstream ancestry, licences and notices. No release, mainnet activation, monetary change or departure from existing security and qualification obligations is authorised.
