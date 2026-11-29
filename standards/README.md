@@ -65,6 +65,8 @@ Use a large metallic coin emblem on the left, classical Roman typography on the 
 
 Aurzola's master emblem and splash design are approved as the visual reference; resource integration and runtime qualification remain open. Retain the existing artwork and artifacts in Denzuve v0.9.0-alpha; adopt the unified design at its next release, subject to independent qualification. Apply the design to Sestovi, Duprezo and Asveru during their respective rebranding programmes. Their artwork remains to be created and approved.
 
+**Numoneta (NUMT) — sixth visual-family member, separate revival programme.** Apply the same visual design language and common splash renderer standard to Numoneta Core (future AMLToken/ABTC revival). Its approved identity is inspired by Roman monetary terms *nummus* and *moneta*, with an antique-bronze palette. Proposed distinguishing accents are deep teal and Roman mint/coin-striking imagery, subject to artwork approval; these distinguish it from Duprezo's bronze and emerald shield/aqueduct identity. The Numoneta emblem and splash remain to be created and approved. See the [Numoneta foundation](https://github.com/Xnuva-Blockchain-Project/Numoneta/blob/main/README.md). Inclusion in the visual family does not change the existing five-currency modernisation priorities, historical preservation requirements or separate Numoneta revival gates.
+
 This is a presentation-only decision. It does not authorise a release, mainnet activation, consensus or monetary change, or replacement of already published binaries. Existing independent qualification gates and programme sequencing remain unchanged.
 
 ## Modular localisation and branding preservation
