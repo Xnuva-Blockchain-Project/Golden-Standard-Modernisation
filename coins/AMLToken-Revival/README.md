@@ -5,6 +5,8 @@
 **Authoritative repository:** [Xnuva-Blockchain-Project/AMLToken-Revival](https://github.com/Xnuva-Blockchain-Project/AMLToken-Revival)  
 **Project source of truth:** [README](https://github.com/Xnuva-Blockchain-Project/AMLToken-Revival/blob/main/README.md) and [public evidence register](https://github.com/Xnuva-Blockchain-Project/AMLToken-Revival/blob/main/docs/EVIDENCE_REGISTER.md) (historical snapshot of 14 September 2026).
 
+> **29 November 2026 status amendment:** The September stasis decision is historical. The separate [Numoneta (NUMT) revival programme](https://github.com/Xnuva-Blockchain-Project/Numoneta) is now in planning/preservation; production remains HOLD. Earlier evidence and deferred test results below are preserved unchanged. No consensus activation or new release is authorised.
+
 ## Identity and preservation covenant
 
 The project concerns the **original native AMLToken / ABTC precursor blockchain**. It is **not** a revival or validation of the later AML Bitcoin product, its advertised proprietary biometric/AML/KYC technology, or an unrelated token using ABTC. The historical legal and marketing context is addressed by the source project's [scope and terminology](https://github.com/Xnuva-Blockchain-Project/AMLToken-Revival/blob/main/docs/SCOPE_AND_TERMINOLOGY.md).
