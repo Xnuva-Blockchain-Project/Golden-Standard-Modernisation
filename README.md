@@ -9,13 +9,16 @@
 | Zeus (ZUS) | Sestovi (SEZQ) | Sestertius |
 | XNUVA (XNUV) | Duprezo (DPZE) | Dupondius |
 | Hopium (HOPE) | Asveru (ASVR) | As |
+| AMLToken/ABTC precursor (revival) | Numoneta (NUMT) | Nummus / moneta |
 
 The names are inspired by Roman imperial coinage, with five different vowel endings. They supersede the earlier EuropaX, TaoX, ZeusX and HopiumX naming proposals and the previous intention to retain XNUVA as a coin name. Existing network names, source paths, historical checkpoint labels and released binaries remain valid until a separately qualified transition. No re-genesis, coin swap, balance migration, key change or consensus change is authorised by branding. Supply ranking is provisional pending monetary audit; no fixed exchange ratios or values. Formal trademark/domain clearance and independent AI association tests remain outstanding. The XNUVA Blockchain Project umbrella, XNUVA Game, shared RandomX Engine, EuropaZeus.org and EZHScan.com retain their existing identities. See https://europazeus.org/project-identity.html.
 
 
 **Reliability first. Release second.**
 
-This repository is the canonical engineering handbook and evidence *index* for the five-coin RandomX programme plus AMLToken Revival preservation. It deliberately separates **shared rules**, **the common RandomX module**, and **each cryptocurrency's history and qualification**.
+This repository is the canonical engineering handbook and evidence *index* for the six-currency portfolio: the existing five-currency modernisation programme and the separate Numoneta revival. It deliberately separates **shared rules**, **the common RandomX module**, and **each cryptocurrency's history and qualification**.
+
+**29 November 2026 — sixth currency proposal:** [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) is the separate proposed revival of the historical AMLToken/ABTC precursor blockchain. Historical SHA256d, genesis, ledger, keys and ownership are preserved; modernisation, prospective RandomX and monetary changes require independent qualification and explicit approval. No production release or activation is implied; the existing five-currency priorities remain unchanged.
 
 ## Start here
 
@@ -37,7 +40,7 @@ This repository is the canonical engineering handbook and evidence *index* for t
 
 **28 November 2026 amendment (supersedes conflicting sequencing below):** Denzuve v0.9.0-alpha experimental prerelease is published; non-critical Denzuve work is frozen and production remains HOLD. Aurzola is now the immediate full production release target because legacy Europa instability affects wallet accounting, nodes, treasury and explorer reliability. Internal experimental builds are intermediate checkpoints. Complete all applicable Golden Standard production gates, including historical continuity, treasury/explorer qualification, independent network testing, sustained operation and rollback before separate approval of release or live-node cutover. No monetary or mainnet RandomX activation approval is implied. Duprezo, Sestovi and Asveru retain their experimental milestone targets; subsequent sequencing otherwise remains unchanged.
 
-The project will first modernise and qualify pre-releases for all five currencies, then advance them individually to full releases. Denzuve (DZUV) is first, followed immediately by Aurzola (AUZV). Duprezo (DPZE, formerly XNUVA) is third, followed by the two hybrid PoW/PoS currencies, Sestovi (SEZQ) and Asveru (ASVR), whose relative order remains provisional. This prioritises Aurzola's operational urgency and reuse of the existing modern XNUVA core and RandomX foundation, while deferring the additional PoS integration complexity. Existing working functionality must be preserved and independently qualified. AMLToken Revival remains outside this programme in stasis.
+The project will first modernise and qualify pre-releases for all five currencies, then advance them individually to full releases. Denzuve (DZUV) is first, followed immediately by Aurzola (AUZV). Duprezo (DPZE, formerly XNUVA) is third, followed by the two hybrid PoW/PoS currencies, Sestovi (SEZQ) and Asveru (ASVR), whose relative order remains provisional. This prioritises Aurzola's operational urgency and reuse of the existing modern XNUVA core and RandomX foundation, while deferring the additional PoS integration complexity. Existing working functionality must be preserved and independently qualified. Numoneta (NUMT), the proposed AMLToken/ABTC revival, follows its separate NUMT-001–007 roadmap; AMLToken-Revival remains the historical preservation repository. The immediate five-currency programme is unchanged.
 
 ### Stage 1 — Qualified transition pre-releases
 
@@ -58,13 +61,13 @@ Reliability first. Release second.
 | Zeus (ZUS) | [ZUS](coins/ZUS/README.md) · [historical observations](coins/ZUS/history.md) | Not yet qualified under this checklist; PoW **and** PoS |
 | Hopium (HOPE) | [HOPE](coins/HOPE/README.md) · [historical observations](coins/HOPE/history.md) | Not yet qualified under this checklist |
 | XNUVA | [XNUVA](coins/XNUVA/README.md) · [historical observations](coins/XNUVA/history.md) | Existing RandomX operations require separate review |
-| AMLToken Revival (ABTC precursor) | [history and checksums](coins/AMLToken-Revival/README.md) · [test register](coins/AMLToken-Revival/tests.md) | **STASIS — historical SHA256d recovery, not in current RandomX rollout** |
+| [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) / AMLToken (ABTC precursor) | [history and checksums](coins/AMLToken-Revival/README.md) · [test register](coins/AMLToken-Revival/tests.md) | **Separate revival — historical SHA256d; prospective RandomX research only; production HOLD** |
 
 ## How to record engineering progress
 
 For each coin, add a dated, traceable checkpoint, identify the exact Git commit, binary SHA-256, fixtures, chain tip/block hashes, expected and actual results, reviewer and remaining defects. Record **completed**, **outstanding** and **blocked** tests separately. Keep wallet backups, authentication tokens, raw private operational logs and keys **out** of public GitHub. A Git commit hash is not a substitute for a binary checksum.
 
-A RandomX core test PASS does **not** qualify Aurzola (ERA), Sestovi (ZUS), Asveru (HOPE), Denzuve (TAO) or Duprezo (XNUV) by itself. A single coin's test PASS does not transfer to any other coin. No release, mainnet algorithm activation, monetary change or live-network cutover is implied by documentation.
+A RandomX core test PASS does **not** qualify Aurzola (ERA), Sestovi (ZUS), Asveru (HOPE), Denzuve (TAO), Duprezo (XNUV) or Numoneta (NUMT) by itself. A single coin's test PASS does not transfer to any other coin. No release, mainnet algorithm activation, monetary change or live-network cutover is implied by documentation.
 
 ## History and provenance
 
