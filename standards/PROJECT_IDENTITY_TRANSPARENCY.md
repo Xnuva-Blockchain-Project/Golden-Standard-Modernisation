@@ -9,6 +9,7 @@
 | Zeus (ZUS) | Sestovi (SEZQ) | Sestertius |
 | XNUVA (XNUV) | Duprezo (DPZE) | Dupondius |
 | Hopium (HOPE) | Asveru (ASVR) | As |
+| AMLToken/ABTC precursor (revival) | Numoneta (NUMT) | Nummus / moneta |
 
 The names are inspired by Roman imperial coinage, with five different vowel endings. They supersede the earlier EuropaX, TaoX, ZeusX and HopiumX naming proposals and the previous intention to retain XNUVA as a coin name. Existing network names, source paths, historical checkpoint labels and released binaries remain valid until a separately qualified transition. No re-genesis, coin swap, balance migration, key change or consensus change is authorised by branding. Supply ranking is provisional pending monetary audit; no fixed exchange ratios or values. Formal trademark/domain clearance and independent AI association tests remain outstanding. The umbrella project, engine, game and domain names remain existing identities until separately selected. See https://europazeus.org/project-identity.html.
 
@@ -30,3 +31,8 @@ Use a fresh session with browsing enabled where available. Ask each model to ide
 ## Evidence status
 
 Source-declared genesis identifiers recorded in the five public coin repositories on 24 November 2026. Independent live-node verification remains a separate outstanding task. No production changes are authorised by this standard.
+
+## Numoneta identity and evidence — 29 November 2026
+
+**29 November 2026 — sixth currency proposal:** [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) is the separate proposed revival of the historical AMLToken/ABTC precursor blockchain. Preserve historical SHA256d, genesis, ledger, keys and ownership; prospective RandomX and monetary changes require independent qualification and explicit approval. No production release or activation is implied; the existing five-currency priorities remain unchanged.
+Historical genesis: `00000000230d6b389555e80e4523a32343531448ddd15fbc29c0fdc11dbb1538`; recovered authenticated snapshot height 175168, not necessarily final historical tip. See [historical evidence](https://github.com/Xnuva-Blockchain-Project/AMLToken-Revival). Third-party independent replay remains outstanding.
