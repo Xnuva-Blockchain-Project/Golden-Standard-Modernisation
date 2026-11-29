@@ -4,7 +4,7 @@
 
 > Public engineering baseline; historical observations are not release approvals. Never commit private keys, credentials, unredacted personal data or sensitive infrastructure details.
 
-**Document ID:** GS-CM-001 \| Version: 1.17 (draft) \| Baseline: 18 November 2026
+**Document ID:** GS-CM-001 \| Version: 1.18 (draft) \| Baseline: 18 November 2026
 
 Applies to TAO Revival, XNUVA, ERA, ZUS, HOPE and every future core,
 miner, wallet, node, network or game-treasury modernisation.
@@ -957,6 +957,7 @@ REVIEWER / DATE / RELEASE DECISION:
 | 1.15 (draft) | 23 November 2026 | Record TaoX CP25E–25X isolated contextual RandomX/P2P, wrong-seed rejection, independent wallet restoration, confirmed spending, restart persistence and GitHub development synchronisation; clarify remaining release blockers | Operator-supplied CP25 logs and local evidence report hash; public release and mainnet activation NOT approved |
 | 1.16 (draft) | 23 November 2026 | Add mandatory 35-item TaoX RandomX completed/outstanding test register; reusable ERA/ZUS/HOPE/XNUVA migration worksheet, per-test evidence schema and explicit no-cross-coin-PASS rules | Operator-requested reusable checklist; baseline from CP25 and prior handbook; all public release gates remain OPEN |
 | 1.17 (draft) | 23 November 2026 | Add proposed Version 2 cryptographic-agility and post-quantum-readiness chapter, separate inert modular architecture from later independent consensus activation; coin-specific migration and testing checklist | Design-only policy based on operator request and NIST/IETF public references; no implementation, activation, security claim or release gate PASS |
+| 1.18 (draft) | 29 November 2026 | Mandatory GUI responsiveness and background processing qualification | Operator agreed; Aurzola TR2-I source correction; runtime qualification outstanding |
 
 
 # 17. Cryptographic Agility and Post-Quantum Readiness — proposed Version 2 architecture (23 November 2026)
@@ -1070,8 +1071,55 @@ Maintain evidence-linked proposals, threat-model revisions, test reports and sig
 
 **Standing requirement:** *Make future cryptographic upgrades possible through deliberate design. Never sacrifice historical validity or existing ownership to make an upgrade appear easy.*
 
+# 18. Mandatory graphical responsiveness and background processing (29 November 2026)
+
+**Standing release requirement — operator agreed.** Applies to every graphical
+wallet and future shared module integration across independent currencies.
+
+A correct chain and accurate wallet balance do not by themselves qualify
+an application whose user interface repeatedly becomes unresponsive.
+
+## 18.1 Engineering controls
+
+- Keep intensive mining, migration, rescans, disk replay and validation off
+  the GUI event loop wherever possible. Use cancellation-aware workers and
+  safe thread lifetimes; never bypass validation or silently drop wallet events.
+- Periodic GUI refresh paths must avoid waiting on contended chain/wallet
+  locks. Defer and retry when safe, retain previously known state and clearly
+  indicate stale or incomplete information. Never display invented balances.
+- Measure event-loop latency, model-refresh duration and CPU/I/O contention.
+  Diagnostics must not disclose keys, credentials or private wallet details.
+- Preserve transaction status, maturity, accounting and shutdown correctness
+  under load; do not trade correctness for an apparently responsive display.
+
+## 18.2 Mandatory qualification evidence
+
+For each exact candidate and supported GUI platform, test fresh network sync,
+local replay/reindex, rescan, ordinary synced use, and a substantial disposable
+wallet containing thousands of historical transactions. Include mining and
+migration when integrated. Exercise navigation, repaint, minimisation and
+restoration, cancellation where supported, clean shutdown and restart.
+Compare wallet ownership and accounting before and after; verify deferred
+updates converge and no transaction notifications are lost.
+
+Record hardware, OS, exact build, workload, event-loop latency distribution,
+maximum observed gaps, any OS unresponsive prompts and supporting diagnostic
+evidence. Set explicit workload-appropriate latency acceptance criteria before
+testing. Unexplained recurring freezes, deadlocks, lost events or inaccurate
+wallet state are release blockers. A slow operation with responsive progress
+and safe cancellation is distinct from a frozen interface.
+
+## 18.3 Aurzola experimental RC1 lesson
+
+Repeated GUI stalls during initial synchronisation were operator-observed.
+TR2-I (Aurzola commit f67971a4729eb92a65a28dd6de8ebf9225147400) removes one
+blocking chain metadata lookup from the wallet status polling path and adds
+latency diagnostics and a contention regression. This is source evidence only:
+the correction has not been compiled or exercised and the sole cause of the
+observed stalls is not established. No cross-currency PASS is implied.
+
 ## Standing rule: NO PASS without scope. NO RELEASE without evidence. NO LOSS OF HISTORY, KEYS OR FUNDS.
 
-Document ends — v1.17 draft, preserving the earlier baselines. Operational proof must be supplied by
+Document ends — v1.18 draft, preserving the earlier baselines. Operational proof must be supplied by
 live logs and independent nodes; a handbook cannot itself validate a
 running cryptocurrency.
