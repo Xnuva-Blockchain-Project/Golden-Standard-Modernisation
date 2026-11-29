@@ -34,3 +34,7 @@ Aurzola Batch I reported completion of 29,997 generated headers, followed by pro
 - Provide observable validation progress and repeatable benchmarks without exposing private peer or wallet data. Preserve genuine PoW checking; do not bypass or weaken tests to achieve speed. Retain short-epoch rollover coverage alongside any longer test-only epoch.
 - Require independent module qualification, then separate per-coin integration and real peer sync qualification before release of acceleration. Record results and justified performance thresholds before sign-off; no existing mandatory release gate is waived. No mainnet activation, monetary change or production deployment authorised by this entry.
 
+
+## Numoneta — separate future adapter
+
+**29 November 2026 — sixth currency proposal:** [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) is the separate proposed revival of the historical AMLToken/ABTC precursor blockchain. Historical SHA256d, genesis, ledger, keys and ownership are preserved; modernisation, prospective RandomX and monetary changes require independent qualification and explicit approval. No production release or activation is implied; the existing five-currency priorities remain unchanged.
