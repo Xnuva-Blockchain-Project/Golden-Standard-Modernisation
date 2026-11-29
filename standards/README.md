@@ -2,6 +2,10 @@
 
 This area defines universal release gates for every coin, miner, wallet, node, and treasury integration. It is independent of any one consensus implementation.
 
+## Mandatory modular-first engineering
+
+Adopted 2026-11-29: [GS-MOD-001 — Modular-first engineering standard](MODULAR_FIRST_ENGINEERING.md) establishes shared qualified modules as the default across all six currencies, subject to historical consensus compatibility, independent per-coin qualification and documented exceptions. Improve shared components rather than duplicate generic implementations. No release or activation is implied.
+
 ## Optional node privacy for the public
 
 For beginner-friendly Tor, SOCKS5 proxy and VPN setup, per-coin compatibility warnings, and independent leak-testing requirements, see the [public node privacy guide](NODE_PRIVACY_TOR_SOCKS5.md). **No coin has been declared Tor-qualified merely because its source advertises proxy settings.**
