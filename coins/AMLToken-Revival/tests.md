@@ -28,3 +28,7 @@
 The precise historic file checksums and source identifiers are in [README](README.md); link to original artefact/chain records and never fabricate freshly verified SHA256 outputs. **Hold new qualification while in stasis**. When work resumes, add dated entries instead of rewriting the archived findings. Protect wallet.dat, all private keys and RPC credentials.
 
 **Status: PAUSED — PRESERVE, DO NOT RELEASE.**
+
+## 29 November 2026 — revival planning resumed
+
+The September stasis references above are retained as historical test evidence. [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) now has a separate NUMT-001–007 programme. Deferred tests remain open for the future candidate; no new PASS, production activation or release is implied.
