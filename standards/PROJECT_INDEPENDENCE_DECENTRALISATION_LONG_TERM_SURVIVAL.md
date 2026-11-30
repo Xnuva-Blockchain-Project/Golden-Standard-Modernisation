@@ -115,6 +115,8 @@ For each independent release, record the project version and tag, source ancestr
 **Status:** Deferred roadmap policy; implementation and qualification open (O).  
 **Scope:** Denzuve (DZUV), Aurzola (AUZV), Sestovi (SEZQ), Asveru (ASVR) and Duprezo (DPZE). AMLToken Revival remains in stasis.
 
+**30 November 2026 amendment:** [GS-ARCH-001](SELECTIVE_INTERNAL_NAMING.md) supersedes conflicting Aurzola-specific timing and reference-implementation provisions in this section. Complete Aurzola TR2 (Phoenix) functional production qualification and release first; deep internal naming is deferred to TR3 (Profundus), with Aurzola as the intended first practical reference. Use neutral descriptive identifiers only for non-identifying infrastructure, preserve distinct coin identities, and retain all compatibility, provenance and per-coin qualification safeguards. Other currencies' current priorities and separate Numoneta revival gates remain unchanged. The original roadmap below is retained for historical context.
+
 ### Agreed programme phases
 
 | Phase | Objective | Entry / completion boundary |
