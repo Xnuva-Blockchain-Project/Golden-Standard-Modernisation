@@ -2,6 +2,10 @@
 
 This area defines universal release gates for every coin, miner, wallet, node, and treasury integration. It is independent of any one consensus implementation.
 
+## Selective internal naming and identity standardisation
+
+Adopted 2026-11-30: [GS-ARCH-001](SELECTIVE_INTERNAL_NAMING.md) requires neutral descriptive names only for genuinely non-identifying infrastructure, distinct currency identities, compatibility protection and preserved provenance. No blanket replacement. Aurzola TR2 (Phoenix) remains focused on functional production qualification; deep renaming is deferred to TR3 (Profundus), the intended first reference implementation. This supersedes conflicting Aurzola-specific sequencing in the earlier deferred roadmap below; other safeguards remain in force.
+
 ## Mandatory modular-first engineering
 
 Adopted 2026-11-29: [GS-MOD-001 — Modular-first engineering standard](MODULAR_FIRST_ENGINEERING.md) establishes shared qualified modules as the default across all six currencies, subject to historical consensus compatibility, independent per-coin qualification and documented exceptions. Improve shared components rather than duplicate generic implementations. No release or activation is implied.
