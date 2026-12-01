@@ -57,3 +57,11 @@ Record P/V/O/B/N/A in each currency's engineering register, with source commit, 
 Related: [GS-MOD-001](MODULAR_FIRST_ENGINEERING.md), [GS-OPS-001](OPERATIONAL_RESILIENCE.md), [GS-LS-001](PROJECT_INDEPENDENCE_DECENTRALISATION_LONG_TERM_SURVIVAL.md), [RandomX qualification](../randomx/checklist.md), [evidence register](../evidence/README.md).
 
 **Permissionless mining. Resilient networks. Preserved historical ownership.**
+
+## 7. Phoenix release scope amendment — 1 December 2026
+
+Project owner has directed that the mining-resilience weakness be addressed within Aurzola Transition Release 2 (Phoenix), even if production release must be delayed. Do not defer the permanent difficulty-resilience solution to a subsequent release or treat the temporary exact-parent recovery permission as sufficient. Phoenix is the first intended reference implementation of the shared [Difficulty Resilience research module](https://github.com/Xnuva-Blockchain-Project/Xnuva-Difficulty-Resilience).
+
+The release register now includes R047–R053: temporary recovery qualification, comparative difficulty research, deterministic implementation and historical parity, separately approved coordinated activation planning, repeated adversarial tests, operational and treasury monitoring, and final integrated release evidence. See [Phoenix TR2 requirements amendment](https://github.com/Xnuva-Blockchain-Project/Aurzola/blob/023b229c3f16da4c156357b784a848dbc259ad4f/programme/docs/AURZOLA-TR2-REGISTER.md#1-december-2026--phoenix-mandatory-resilience-amendment).
+
+Treat repeated disruption as an anticipated adversarial scenario, not a proven allegation against an identified party. Use isolated simulations and test networks, not deliberate disruption of public mainnet. Production remains HOLD. Scope approval is not approval of a difficulty algorithm, parameters, activation height, protocol fork, or mainnet deployment. Preserve all previous safeguards and per-currency qualification.
