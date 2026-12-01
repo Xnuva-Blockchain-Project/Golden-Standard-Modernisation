@@ -30,6 +30,10 @@ Adopted 2026-11-25: after each qualified transition, maintain independent projec
 
 [GS-LS-001 section 8](PROJECT_INDEPENDENCE_DECENTRALISATION_LONG_TERM_SURVIVAL.md#8-independent-evolution--reaffirmation-and-implementation-rule) confirms no future routine Bitcoin Core rebases or wholesale replacement. Review useful upstream features and security fixes selectively; document provenance, compatibility and qualification. The existing pinned transition foundation and release gates remain unchanged.
 
+## Mandatory mining resilience and network availability
+
+Adopted 2026-12-01: [GS-MIN-001 — Mining resilience and network availability](MINING_NETWORK_RESILIENCE.md) establishes mandatory MIN-01–MIN-10 across all six currencies: difficulty resilience, safe stale-tip recovery, CPU-accessible permissionless mining, RPC and mining health, treasury reconciliation, cross-version acceptance and independent qualification. Aurzola Phoenix Q08C/Q08D motivate this standard; the miner's identity and intent remain unconfirmed. No consensus change, release or activation is authorised.
+
 ## Mandatory operational resilience
 
 [GS-OPS-001](OPERATIONAL_RESILIENCE.md) requires GUI responsiveness under load and safe recovery after interrupted operation, simulated power loss, upgrades and database recovery. These are qualification obligations, not verified results.
