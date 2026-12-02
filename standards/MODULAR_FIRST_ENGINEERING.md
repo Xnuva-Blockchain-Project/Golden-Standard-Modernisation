@@ -27,6 +27,12 @@ This precedence never overrides historical consensus, monetary policy, blockchai
 
 Existing component-specific standards remain authoritative for detailed requirements. This list sets architecture direction, not a claim that every module already exists or is qualified.
 
+### Authoritative module inventory
+
+Maintain the dated [shared module register](SHARED_MODULE_REGISTER.md)
+as the inventory companion to this standard. Repository or staging
+existence does not establish qualification or universal applicability.
+
 ## 3. Improve the module, not the fork
 
 If a currency has a superior implementation, inspect its provenance, preserve a verified baseline, and evaluate the improvement for the shared module. Integrate only after review, compatibility and regression evidence. Other currencies adopt reviewed, pinned module revisions through their own independent qualification. Avoid silent duplication, unpinned dependencies, automatic production upgrades and coin-specific forks of generic code.

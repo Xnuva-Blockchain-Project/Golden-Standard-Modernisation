@@ -27,6 +27,7 @@ This repository is the canonical engineering handbook and evidence *index* for t
 | Shared standards | [standards/](standards/README.md) | Safety, backups, historical continuity, independent network acceptance and release/rollback gates |
 | **Selective internal naming** | [GS-ARCH-001](standards/SELECTIVE_INTERNAL_NAMING.md) | Neutral generic infrastructure; unique currency identities; Aurzola deep renaming deferred to TR3 (Profundus) |
 | **Mandatory modular-first engineering** | [GS-MOD-001](standards/MODULAR_FIRST_ENGINEERING.md) | Shared qualified modules take precedence across all six currencies; preserve consensus and independently qualify each integration |
+| **Shared module register (17)** | [Module register](standards/SHARED_MODULE_REGISTER.md) | Eight independent repositories and nine Profundus staged packages; qualification tracked separately |
 | **Website deployment and recovery** | [GS-WEB-001 — W01–W12](standards/WEBSITE_DEPLOYMENT_RECOVERY.md) | Mandatory independent backups, hosting-ready provenance, verification and rollback |
 | **Mandatory proxy release gate** | [SOCKS5/Tor qualification standard](standards/MANDATORY_PROXY_COMPATIBILITY_RELEASE_GATE.md) | Required per-coin proxy/no-leak tests on actual modernised binaries before release; Tor v3 claims separately gated |
 | **Node operator privacy** | [Tor, SOCKS5 and VPN guide](standards/NODE_PRIVACY_TOR_SOCKS5.md) | Optional node networking, current per-coin caveats, troubleshooting and privacy checks |
