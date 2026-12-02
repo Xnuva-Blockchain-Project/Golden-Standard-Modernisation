@@ -1,4 +1,17 @@
-# Golden Standard Cryptocurrency Modernisation (GSH)
+# XNUVA Blockchain Project — Engineering Library
+
+**Two companion books · established 2 December 2026**
+
+| Book | Purpose |
+|---|---|
+| [Book I — Golden Standard Handbook (GSH)](books/GSH/README.md) | Normative engineering rules: what must be satisfied, preserved and independently approved. |
+| [Book II — Engineering Reference Handbook (ERH)](books/ERH/README.md) | Architecture, shared modules, diagrams, implementation references, currency records and evidence: how the engineering fits together. |
+
+The GSH governs qualification; the ERH explains implementation and records
+evidence. Neither a diagram nor a reference implementation waives a GSH
+requirement. Existing source paths, document identifiers, historical records
+and evidence links remain valid. Both books live in this repository; each
+chapter is linked to its single maintained source.
 
 ## Roman heritage rebranding decision — 25 November 2026
 
@@ -16,11 +29,11 @@ The names are inspired by Roman imperial coinage, with five different vowel endi
 
 **Reliability first. Release second.**
 
-This repository is the canonical engineering handbook and evidence *index* for the six-currency portfolio: the existing five-currency modernisation programme and the separate Numoneta revival. It deliberately separates **shared rules**, **the common RandomX module**, and **each cryptocurrency's history and qualification**.
+This repository houses the two companion handbooks and evidence *index* for the six-currency portfolio: the existing five-currency modernisation programme and the separate Numoneta revival. It deliberately separates **shared rules**, **the common RandomX module**, and **each cryptocurrency's history and qualification**.
 
 **29 November 2026 — sixth currency proposal:** [Numoneta (NUMT)](https://github.com/Xnuva-Blockchain-Project/Numoneta) is the separate proposed revival of the historical AMLToken/ABTC precursor blockchain. Historical SHA256d, genesis, ledger, keys and ownership are preserved; modernisation, prospective RandomX and monetary changes require independent qualification and explicit approval. No production release or activation is implied; the existing five-currency priorities remain unchanged.
 
-## Start here
+## Detailed library navigation
 
 | Area | Where to go | Purpose |
 |---|---|---|

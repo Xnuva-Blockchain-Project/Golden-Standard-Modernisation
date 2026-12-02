@@ -1,5 +1,7 @@
 # Evidence, checksums and audit templates
 
+Part of [Book II — Engineering Reference Handbook (ERH)](../books/ERH/README.md), ERH-06. Evidence is assessed against the mandatory [GSH](../books/GSH/README.md) gates.
+
 Each coin should store a **sanitised** evidence manifest, one entry per test and checkpoint, under its own folder. Preserve raw logs, wallet backups and credentials offline; never upload them to this public repository.
 
 ## Evidence entry template

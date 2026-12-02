@@ -1,5 +1,9 @@
 # GS-MOD-001 — Shared module register
 
+**Book II — [Engineering Reference Handbook (ERH)](../books/ERH/README.md), ERH-02.**
+This is a maintained engineering inventory, not a normative standard.
+Its companion GSH policy remains GS-MOD-001.
+
 **Baseline: 2 December 2026. Scope: 17 shared engineering modules (8 independent repositories + 9 staged export packages).**
 
 Companion register to [GS-MOD-001](MODULAR_FIRST_ENGINEERING.md).

@@ -1,5 +1,9 @@
 # Shared engineering standards
 
+Part of [Book I — Golden Standard Handbook (GSH)](../books/GSH/README.md).
+For architectural explanations, module inventory, implementation references
+and evidence navigation, see [Book II — Engineering Reference Handbook (ERH)](../books/ERH/README.md). The ERH does not supersede these standards.
+
 This area defines universal release gates for every coin, miner, wallet, node, and treasury integration. It is independent of any one consensus implementation.
 
 ## Selective internal naming and identity standardisation

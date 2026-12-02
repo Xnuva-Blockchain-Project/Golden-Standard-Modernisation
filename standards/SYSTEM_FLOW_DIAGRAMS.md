@@ -1,5 +1,8 @@
 # System flow diagrams and modular architecture
 
+**Book II — [Engineering Reference Handbook (ERH)](../books/ERH/README.md), ERH-01.**
+Reference diagrams; mandatory rules remain in [Book I — GSH](../books/GSH/README.md).
+
 **GS-MOD-001 companion — 2 December 2026**
 
 These diagrams explain the engineering architecture of the XNUVA Blockchain

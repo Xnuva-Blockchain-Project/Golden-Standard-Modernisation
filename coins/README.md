@@ -1,5 +1,7 @@
 # Per-coin engineering records
 
+Part of [Book II — Engineering Reference Handbook (ERH)](../books/ERH/README.md), ERH-05. The GSH remains authoritative for release requirements.
+
 Each coin has a **dedicated home** for chronology, testing, hashes and outstanding release gates. Cross-coin RandomX implementation details belong under [randomx/](../randomx/README.md); shared policy belongs under [standards/](../standards/README.md).
 
 | Coin | Engineering record | Distinguishing requirements |
