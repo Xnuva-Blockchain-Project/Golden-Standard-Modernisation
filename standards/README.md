@@ -17,6 +17,10 @@ engineering modules: eight independent repositories and nine Profundus
 export packages on separate staging branches. Source snapshots and
 scoped qualification evidence are recorded separately from release approval.
 
+## System flow diagrams and modular architecture
+
+See the [six system flow diagrams](SYSTEM_FLOW_DIAGRAMS.md) for the ecosystem, module relationships, safe integration, release gates, improvement propagation and runtime recovery. Architectural intent is distinguished from qualification evidence.
+
 ## Optional node privacy for the public
 
 For beginner-friendly Tor, SOCKS5 proxy and VPN setup, per-coin compatibility warnings, and independent leak-testing requirements, see the [public node privacy guide](NODE_PRIVACY_TOR_SOCKS5.md). **No coin has been declared Tor-qualified merely because its source advertises proxy settings.**

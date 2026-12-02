@@ -8,6 +8,8 @@ Asveru (ASVR) and Numoneta (NUMT, separate revival). Applicability varies
 by currency. The register does not authorize consensus changes, issuance
 changes, releases or live activation.
 
+For visual relationships and lifecycle flows, see the [system flow diagrams](SYSTEM_FLOW_DIAGRAMS.md).
+
 ## Independent repositories (8)
 
 Repository existence verified on GitHub. Links are repository locations,

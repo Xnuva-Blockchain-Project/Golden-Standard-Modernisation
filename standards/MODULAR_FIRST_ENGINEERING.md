@@ -33,6 +33,8 @@ Maintain the dated [shared module register](SHARED_MODULE_REGISTER.md)
 as the inventory companion to this standard. Repository or staging
 existence does not establish qualification or universal applicability.
 
+The [system flow diagrams](SYSTEM_FLOW_DIAGRAMS.md) show the architecture and required integration and release flow. They supplement, not replace, this standard.
+
 ## 3. Improve the module, not the fork
 
 If a currency has a superior implementation, inspect its provenance, preserve a verified baseline, and evaluate the improvement for the shared module. Integrate only after review, compatibility and regression evidence. Other currencies adopt reviewed, pinned module revisions through their own independent qualification. Avoid silent duplication, unpinned dependencies, automatic production upgrades and coin-specific forks of generic code.
