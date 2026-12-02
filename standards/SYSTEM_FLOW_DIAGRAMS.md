@@ -23,7 +23,7 @@ not a runtime controller.
 ```mermaid
 flowchart TB
     GSH["Golden Standard Handbook<br/>Engineering policy and evidence"]
-    MODULES["Shared engineering modules<br/>8 independent repositories + 9 staged packages"]
+    MODULES["Shared engineering modules<br/>17 independent repositories"]
     ADAPTER["Currency-specific integration<br/>Pinned modules and native policy adapters"]
     subgraph COINS["Six independent blockchains"]
         direction LR
@@ -64,8 +64,8 @@ ExchangeTrade's separate non-monetary data ledger is not a seventh currency.
 ## 2. Shared module architecture
 
 Every registered module appears once. Grouping is functional, not a claim
-that every module links to every other module. Labels identify independent
-repositories (MOD-01–08) and staged exports (MOD-09–17).
+that every module links to every other module. All seventeen labels identify independent repositories (MOD-01–17).
+MOD-09–17 were imported from the original qualified staging snapshots.
 
 ```mermaid
 flowchart TB
@@ -102,12 +102,9 @@ flowchart TB
     TX -. "Applicable qualified components" .-> ADAPTER
     PLATFORM -. "Applicable qualified components" .-> ADAPTER
     ADAPTER --> CORE["Independent currency core, node and wallet"]
-    classDef staged stroke-dasharray: 5 4
-    class M09,M10,M11,M12,M13,M14,M15,M16,M17 staged
 ```
 
-Dashed node borders mark the nine staged exports. The two solid
-module-to-module arrows are the explicit package relationships:
+The two solid module-to-module arrows are the explicit package relationships:
 MOD-10 consumes MOD-09 and MOD-16 consumes MOD-14. Other runtime and
 build dependencies require their own reviewed dependency manifests.
 The PoS engine is only applicable to independently qualified hybrid
@@ -139,8 +136,10 @@ flowchart TD
     RELEASE -. "Separate approval if consensus changes" .-> ACT["Forward-only activation qualification"]
 ```
 
-A module PASS is not a currency PASS. The nine staged exports still
-require independent package installation and downstream qualification.
+A module PASS is not a currency PASS. The nine separated packages have
+passed staged installation and downstream fixture qualification (F3Y),
+with exact source-tree equality verified at publication. New pinned
+currency integrations and their affected qualification remain outstanding.
 Aurzola R3Q integrated test success does not transfer to other currencies
 or to later R4 source changes. Live activation requires its own
 network-specific qualification and approval.

@@ -4,7 +4,7 @@
 This is a maintained engineering inventory, not a normative standard.
 Its companion GSH policy remains GS-MOD-001.
 
-**Baseline: 2 December 2026. Scope: 17 shared engineering modules (8 independent repositories + 9 staged export packages).**
+**Baseline: 2 December 2026. Scope: 17 shared engineering modules in 17 independent repositories (M01–M03 verified).**
 
 Companion register to [GS-MOD-001](MODULAR_FIRST_ENGINEERING.md).
 Applies to Aurzola (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ),
@@ -14,7 +14,7 @@ changes, releases or live activation.
 
 For visual relationships and lifecycle flows, see the [system flow diagrams](SYSTEM_FLOW_DIAGRAMS.md).
 
-## Independent repositories (8)
+## Existing independent repositories (MOD-01–08)
 
 Repository existence verified on GitHub. Links are repository locations,
 not qualified version pins. Standalone and per-consumer qualification
@@ -31,24 +31,50 @@ must be evidenced separately; no blanket PASS is assigned.
 | MOD-07 | [Migration Module](https://github.com/Xnuva-Blockchain-Project/Xnuva-Migration-Module) | Migration infrastructure; preserve chain and wallet ownership |
 | MOD-08 | [Difficulty Resilience](https://github.com/Xnuva-Blockchain-Project/Xnuva-Difficulty-Resilience) | Network availability and difficulty resilience; preserve each chain's rules |
 
-## Profundus staged export packages (9)
+## Newly separated independent repositories (MOD-09–17)
 
-All packages are preserved in the Aurzola repository, under
-`programme/module-extraction/package/` on separate staging branches.
-The immutable links identify the reviewed inventory snapshot, not a
-production-approved dependency revision. No new repositories created yet.
+Original packages remain preserved in Aurzola under
+`programme/module-extraction/package/` on their staging branches.
+On 2 December 2026, all nine were published as independent public repositories.
+The published commit trees match their original qualified package trees exactly;
+initial commit messages preserve source provenance. These are verified import
+revisions, not production-approved dependency selections.
 
-| ID | Module / staging branch | Snapshot commit | Responsibility |
+| ID | Independent repository | Original snapshot | Responsibility |
 |---|---|---|---|
-| MOD-09 | [PoW Consensus Transition](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/pow-consensus-transition) | [`82c1010e938e`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/82c1010e938e22b0dd10b7d0202fbad264965260/programme/module-extraction/package) | Algorithm selection and seed-height transition arithmetic |
-| MOD-10 | [Contextual Seed Tracker](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/pow-contextual-seed-tracker) | [`570c9f1b4bad`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/570c9f1b4badb143c2b7adcea4606b066dbb0df1/programme/module-extraction/package) | Verified-header seed tracking and batch state |
-| MOD-11 | [Difficulty Retarget Arithmetic](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/pow-retarget-arithmetic) | [`850d7a75cea4`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/850d7a75cea474365c32d47b5daaf201bf0916e1/programme/module-extraction/package) | Historical target scaling |
-| MOD-12 | [PoW Target and Chainwork](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/pow-target-work) | [`7f520a51ab79`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/7f520a51ab797551274a6f299e21526d98f05fcf/programme/module-extraction/package) | Compact target checks and per-block work |
-| MOD-13 | [Blockchain Ancestry](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/chain-ancestry) | [`d81d7c53e17f`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/d81d7c53e17f227a4288968b137642657cd9af35/programme/module-extraction/package) | Ancestor, locator and common-ancestor traversal |
-| MOD-14 | [Atomic Amount Arithmetic](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/atomic-amount-arithmetic) | [`fddff0e502c4`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/fddff0e502c41240b9fb0a8ad0fc61af061e1fc1/programme/module-extraction/package) | Bounded atomic arithmetic and decimal conversions |
-| MOD-15 | [Fee Ratio Arithmetic](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/fee-ratio-arithmetic) | [`7d47165d5ced`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/7d47165d5cedbb2a8bab9aa122b9a5d46bc73a1e/programme/module-extraction/package) | Signed wide multiplication and division |
-| MOD-16 | [Transaction Structure Validation](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/transaction-structure) | [`4f1d44fdaece`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/4f1d44fdaece4a6672f78fd31fc97e85139fd8d5/programme/module-extraction/package) | Output checks, uniqueness, locks, ordinary value conservation |
-| MOD-17 | [Merkle Commitment Infrastructure](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/modules/merkle-commitment) | [`0e58c69f58e2`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/0e58c69f58e251939aec120b95b6222d680c0fe6/programme/module-extraction/package) | Historical reduction, mutation detection and inclusion paths |
+| MOD-09 | [PoW Consensus Transition](https://github.com/Xnuva-Blockchain-Project/Xnuva-PoW-Consensus-Transition) | [`82c1010e938e`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/82c1010e938e22b0dd10b7d0202fbad264965260/programme/module-extraction/package) | Algorithm selection and seed-height transition arithmetic |
+| MOD-10 | [Contextual Seed Tracker](https://github.com/Xnuva-Blockchain-Project/Xnuva-Contextual-Seed-Tracker) | [`570c9f1b4bad`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/570c9f1b4badb143c2b7adcea4606b066dbb0df1/programme/module-extraction/package) | Verified-header seed tracking and batch state |
+| MOD-11 | [Difficulty Retarget Arithmetic](https://github.com/Xnuva-Blockchain-Project/Xnuva-Difficulty-Retarget-Arithmetic) | [`850d7a75cea4`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/850d7a75cea474365c32d47b5daaf201bf0916e1/programme/module-extraction/package) | Historical target scaling |
+| MOD-12 | [PoW Target and Chainwork](https://github.com/Xnuva-Blockchain-Project/Xnuva-PoW-Target-Chainwork) | [`7f520a51ab79`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/7f520a51ab797551274a6f299e21526d98f05fcf/programme/module-extraction/package) | Compact target checks and per-block work |
+| MOD-13 | [Blockchain Ancestry](https://github.com/Xnuva-Blockchain-Project/Xnuva-Blockchain-Ancestry) | [`d81d7c53e17f`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/d81d7c53e17f227a4288968b137642657cd9af35/programme/module-extraction/package) | Ancestor, locator and common-ancestor traversal |
+| MOD-14 | [Atomic Amount Arithmetic](https://github.com/Xnuva-Blockchain-Project/Xnuva-Atomic-Amount-Arithmetic) | [`fddff0e502c4`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/fddff0e502c41240b9fb0a8ad0fc61af061e1fc1/programme/module-extraction/package) | Bounded atomic arithmetic and decimal conversions |
+| MOD-15 | [Fee Ratio Arithmetic](https://github.com/Xnuva-Blockchain-Project/Xnuva-Fee-Ratio-Arithmetic) | [`7d47165d5ced`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/7d47165d5cedbb2a8bab9aa122b9a5d46bc73a1e/programme/module-extraction/package) | Signed wide multiplication and division |
+| MOD-16 | [Transaction Structure Validation](https://github.com/Xnuva-Blockchain-Project/Xnuva-Transaction-Structure) | [`4f1d44fdaece`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/4f1d44fdaece4a6672f78fd31fc97e85139fd8d5/programme/module-extraction/package) | Output checks, uniqueness, locks, ordinary value conservation |
+| MOD-17 | [Merkle Commitment Infrastructure](https://github.com/Xnuva-Blockchain-Project/Xnuva-Merkle-Commitment) | [`0e58c69f58e2`](https://github.com/Xnuva-Blockchain-Project/Aurzola/tree/0e58c69f58e251939aec120b95b6222d680c0fe6/programme/module-extraction/package) | Historical reduction, mutation detection and inclusion paths |
+
+## M02–M03 — exact source transfer evidence
+
+Each row records the immutable published revision and exact matching Git tree.
+The original source snapshot is linked above. No staging branch was deleted.
+
+| ID | Published commit | Matching tree SHA-1 |
+|---|---|---|
+| MOD-09 | [`90a7e24085f518e76ca8c81a8f03dd4260b9423c`](https://github.com/Xnuva-Blockchain-Project/Xnuva-PoW-Consensus-Transition/commit/90a7e24085f518e76ca8c81a8f03dd4260b9423c) | `753716a520f3475bef5a2d3e390a2cc852c0631e` |
+| MOD-10 | [`354fa5a52b104c15d285661640e40156843299df`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Contextual-Seed-Tracker/commit/354fa5a52b104c15d285661640e40156843299df) | `3a1f750666075086263edeb658d106fb2d1fd174` |
+| MOD-11 | [`ff8eb84d0fd20b530e46a3ba3daa6b3e355231de`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Difficulty-Retarget-Arithmetic/commit/ff8eb84d0fd20b530e46a3ba3daa6b3e355231de) | `fb784f62ff3c7c0bfaec6ae1d27033d50ab8e383` |
+| MOD-12 | [`c3b95fd4b83ca7753548ba9e4d702ae5d28c3cf2`](https://github.com/Xnuva-Blockchain-Project/Xnuva-PoW-Target-Chainwork/commit/c3b95fd4b83ca7753548ba9e4d702ae5d28c3cf2) | `80ed60dc7b76fa9f039055fe17f8c7db59937d23` |
+| MOD-13 | [`29d6f59c9948460068421066cd9802359dd5e3d3`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Blockchain-Ancestry/commit/29d6f59c9948460068421066cd9802359dd5e3d3) | `2f5d06b59afc065a6f1b2e47d4db71f57e8557ee` |
+| MOD-14 | [`9383bc0d15608cb4a787a8034db15928ae5be907`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Atomic-Amount-Arithmetic/commit/9383bc0d15608cb4a787a8034db15928ae5be907) | `20d25dd0ed806afcb51a1664eefdd14ebab287aa` |
+| MOD-15 | [`92035486797f1a3a95850db610d45663dc877ee2`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Fee-Ratio-Arithmetic/commit/92035486797f1a3a95850db610d45663dc877ee2) | `2a1827f2c8e5a7383809d99ec1331dc1c1ffc141` |
+| MOD-16 | [`ffe41e3f192659cba361d9f80c8d5b73f87d85f8`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Transaction-Structure/commit/ffe41e3f192659cba361d9f80c8d5b73f87d85f8) | `62509c5bb130145f4f088fbb39942b1163777592` |
+| MOD-17 | [`1ca06017b4e6773e5cd6be22668e4781c8d82c14`](https://github.com/Xnuva-Blockchain-Project/Xnuva-Merkle-Commitment/commit/1ca06017b4e6773e5cd6be22668e4781c8d82c14) | `fe850c42f6df9a43e10a30131215dbe33f7f7f6e` |
+
+[F3Y staged standalone build, test, installation and downstream consumer qualification](https://github.com/Xnuva-Blockchain-Project/Aurzola/actions/runs/46935085351)
+passed at Aurzola commit `5dc1170ce4530cb78798bec1800e80e7cc88d98b`.
+Exact tree equality carries that evidence to the identical imported contents;
+it is not a fresh build in the destination repositories or a qualification of
+new dependency wiring in any currency. MOD-10 depends on MOD-09 and MOD-16
+on MOD-14. Pinning and per-consumer integration remain outstanding.
 
 ## Evidence and limits
 
@@ -67,8 +93,10 @@ are not live protected output or spending qualification.
 
 - Keep stable module IDs, exact repository/branch and reviewed commit, licence,
   dependency pins, supported consumers, qualification and outstanding defects.
-- Create independent repositories for the nine staged packages during the
-  development-machine session, retaining source provenance and licences.
+- M01–M03 completed for MOD-09–17: repositories created, exact source trees
+  imported, and provenance verified; retain original staging evidence.
+- M04 pending: integrate exact reviewed dependency revisions into each
+  applicable currency without changing historical rules.
 - Verify clean standalone configure/build/test/install, downstream import,
   dependency resolution and a second isolated consumer or fixture.
 - Record per-currency integration, historical equivalence, network acceptance,

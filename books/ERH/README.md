@@ -18,7 +18,7 @@ rules, qualification, release and activation decisions.
 | Chapter | Subject | Maintained reference |
 |---|---|---|
 | ERH-01 | System architecture and six lifecycle flow diagrams | [System flow diagrams](../../standards/SYSTEM_FLOW_DIAGRAMS.md) |
-| ERH-02 | Shared module catalogue — 17 registered modules, 8 repositories and 9 staged exports at baseline | [Shared module register](../../standards/SHARED_MODULE_REGISTER.md) |
+| ERH-02 | Shared module catalogue — 17 registered modules in 17 independent repositories | [Shared module register](../../standards/SHARED_MODULE_REGISTER.md) |
 | ERH-03 | Common PoW architecture, RandomX contracts, seed/epoch and multicore qualification | [RandomX reference](../../randomx/README.md) · [Test checklist](../../randomx/checklist.md) |
 | ERH-04 | Node privacy, Tor, SOCKS5 and VPN operator guidance | [Node operator guide](../../standards/NODE_PRIVACY_TOR_SOCKS5.md) |
 | ERH-05 | Currency-specific architecture, historical continuity, checkpoints and qualification records | [Six currency engineering records](../../coins/README.md) |
@@ -42,7 +42,7 @@ relative links and historical citations remain valid. New ERH-only
 chapters may be placed here; update the table of contents and relevant
 cross-references. Do not maintain duplicate authoritative copies.
 
-The 17-module baseline is a dated count, not a ceiling. Distinguish
+The 17-repository baseline is a dated count, not a ceiling. Distinguish
 staged packages, standalone qualification, integrated qualification
 and live activation. Never infer production status from reference
 diagrams or repository existence. Each currency retains its own
