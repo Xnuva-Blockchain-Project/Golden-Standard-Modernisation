@@ -54,6 +54,16 @@ Prepare future coin source, tests and module integration on GitHub where practic
 
 This policy does not change the existing release sequence, deferred Transition Release 2 internal source-identity policy, or separate Numoneta revival gates. It does not authorise monetary changes, mainnet activation, production migration or release. Retain independent blockchains and release ownership, upstream attribution, and selective security backports.
 
+## 6. Cumulative development and continuity
+
+Before a new batch, identify the furthest verified repository baseline and inspect existing implementations, open branches, module versions and evidence. Reuse or extend qualified work rather than repeat it. Record exceptions and their justification.
+
+Maintain a repository-based engineering register with exact commit and module references, completed scope, executed evidence, outstanding defects and the next unfinished batch. Chat summaries are navigation aids, not authoritative qualification records. Distinguish designed, implemented, integrated, executed-tested and production-qualified states. Never infer a PASS from committed tests or a prior estimate.
+
+Select new and affected tests using the actual change and dependency impact. Reuse prior results only where source, relevant dependencies, configuration and environment remain applicable; preserve the original evidence reference. Run broader regression when shared dependencies, consensus, security, recovery or release gates require it. This provision does not waive any Golden Standard release gate.
+
+At handover, reconcile branch ancestry and outstanding work, preserve verified checkpoints and avoid destructive history changes. Continue from the furthest appropriate verified baseline; keep experimental branches isolated until integration is qualified.
+
 **Six independent currencies. One engineering standard. One modular philosophy.**
 
 **Reliability first. Release second.**
