@@ -38,6 +38,7 @@ This repository houses the two companion handbooks and evidence *index* for the 
 | Area | Where to go | Purpose |
 |---|---|---|
 | Shared standards | [standards/](standards/README.md) | Safety, backups, historical continuity, independent network acceptance and release/rollback gates |
+| **Quantum Shield and cryptographic resilience** | [GS-SEC-001 — QS-01–QS-10](standards/QUANTUM_SHIELD_CRYPTOGRAPHIC_RESILIENCE.md) | Critical shared post-quantum security standard; independent Profundus qualification and separate activation approval |
 | **Selective internal naming** | [GS-ARCH-001](standards/SELECTIVE_INTERNAL_NAMING.md) | Neutral generic infrastructure; unique currency identities; Aurzola deep renaming deferred to TR3 (Profundus) |
 | **Mandatory modular-first engineering** | [GS-MOD-001](standards/MODULAR_FIRST_ENGINEERING.md) | Shared qualified modules take precedence across all six currencies; preserve consensus and independently qualify each integration |
 | **Shared module register (17)** | [Module register](standards/SHARED_MODULE_REGISTER.md) | Eight independent repositories and nine Profundus staged packages; qualification tracked separately |

@@ -25,6 +25,7 @@ Numoneta (NUMT, separate revival). Each chain remains independent.
 | GSH-08 | Website deployment and recovery | [GS-WEB-001](../../standards/WEBSITE_DEPLOYMENT_RECOVERY.md) |
 | GSH-09 | Project identity and transparency | [Identity and research accuracy](../../standards/PROJECT_IDENTITY_TRANSPARENCY.md) |
 | GSH-10 | Common wallet presentation, localisation, historical cryptographic identity and other shared requirements | [Shared standards index](../../standards/README.md) |
+| GSH-11 | Quantum Shield and cryptographic resilience | [GS-SEC-001](../../standards/QUANTUM_SHIELD_CRYPTOGRAPHIC_RESILIENCE.md) |
 
 Chapter numbers are navigation identifiers, not replacements for existing
 standard IDs or gate numbers. Later dated approved amendments supersede

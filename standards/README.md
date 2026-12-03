@@ -6,6 +6,10 @@ and evidence navigation, see [Book II — Engineering Reference Handbook (ERH)](
 
 This area defines universal release gates for every coin, miner, wallet, node, and treasury integration. It is independent of any one consensus implementation.
 
+## Mandatory Quantum Shield and cryptographic resilience
+
+Adopted 2026-12-03: [GS-SEC-001 — Quantum Shield and cryptographic resilience](QUANTUM_SHIELD_CRYPTOGRAPHIC_RESILIENCE.md) establishes critical QS-01–QS-10 qualification requirements for all six currencies, beginning with Profundus. Shared post-quantum authentication, safe historical migration, independent per-currency qualification and accurate security disclosure are mandatory. No implementation PASS or mainnet activation is implied.
+
 ## Selective internal naming and identity standardisation
 
 Adopted 2026-11-30: [GS-ARCH-001](SELECTIVE_INTERNAL_NAMING.md) requires neutral descriptive names only for genuinely non-identifying infrastructure, distinct currency identities, compatibility protection and preserved provenance. No blanket replacement. Aurzola TR2 (Phoenix) remains focused on functional production qualification; deep renaming is deferred to TR3 (Profundus), the intended first reference implementation. This supersedes conflicting Aurzola-specific sequencing in the earlier deferred roadmap below; other safeguards remain in force.
