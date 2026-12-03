@@ -50,4 +50,12 @@ TR3 (Profundus) is the separately scoped deep internal identity and architectura
 
 This dated amendment supersedes conflicting Aurzola-specific source-renaming sequencing and reference-implementation provisions in the earlier GS-LS-001 section 7 roadmap. Other safeguards and independent evolution requirements remain in force. No source refactor, release, production deployment or activation is authorised by this documentation alone.
 
+## 6. Common major-release generation naming — adopted 3 December 2026
+
+Every new major software generation MUST have a single project-wide release name, used across all six currencies: Aurzola (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ), Asveru (ASVR) and Numoneta (NUMT). The canonical public designation is "<Currency> <Generation>", for example Denzuve Profundus. Profundus is the common designation for the current deep-modernisation generation; use the same convention for subsequent major generations.
+
+Use the generation name consistently in development programmes, release notes, operator-facing documentation and release identification. Record the actual currency-specific software version, source commit, build identity and qualification status alongside it. Minor updates, patches and release candidates retain the parent generation name with their own version and status; they do not create a new generation.
+
+Shared generation naming is not proof of identical features, binary equivalence, simultaneous release, qualified integration, or mainnet activation. Currency-specific release gates, historical compatibility, monetary policy, network identity, and Numoneta's separate revival gates remain mandatory. Never relabel existing historical artifacts or imply that an unreleased generation is deployed. Record each currency's actual deployed generation separately from its development target.
+
 **Reliability first. Release second. Integrity always.**
