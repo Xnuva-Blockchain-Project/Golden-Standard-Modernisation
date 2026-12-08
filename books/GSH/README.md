@@ -9,7 +9,15 @@
 The GSH is the normative engineering book: what every applicable candidate
 must satisfy before release, migration or activation. It applies to Aurzola
 (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ), Asveru (ASVR) and
-Numoneta (NUMT, separate revival). Each chain remains independent.
+Numoneta (NUMT, separate revival), and Uminta (UMTA). Each chain remains independent.
+
+## Binding amendment — independent engineering review (8 December 2026)
+
+Independent engineering review and evidence reconciliation are mandatory for major engineering batches and before release approval across all seven currencies. The project owner retains strategic direction, scope control and final approval. The implementation assistant carries out authorised engineering; Dot is the designated independent AI reviewer, not the release authority. Human oversight remains mandatory.
+
+The reviewer examines the pinned source, actual operator evidence, engineering register, operational failure modes and outstanding gates; challenges implementation conclusions and scope expansion; and distinguishes implementation, activation, demonstrated behaviour and missing evidence. Record substantiated discrepancies, closure evidence, inaccessible evidence and reviewer conclusions in the applicable engineering register. Do not reopen completed qualification within its tested scope without contradictory evidence or a relevant change. Resolve or explicitly retain genuine defects as blockers; independent review does not waive any existing Golden Standard requirement or transfer qualification between currencies.
+
+Uminta is the reference technological foundation for the resumed six independent modernisation programmes. Complete Uminta first; resume the other six methodically, one at a time, from preserved checkpoints. Preserve all independent chain histories and monetary rules. This amendment supersedes the development freeze of 6 December 2026; it authorises no live consensus change, production release or swap activation.
 
 ## Contents
 
