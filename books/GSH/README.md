@@ -19,6 +19,10 @@ The reviewer examines the pinned source, actual operator evidence, engineering r
 
 Uminta is the reference technological foundation for the resumed six independent modernisation programmes. Complete Uminta first; resume the other six methodically, one at a time, from preserved checkpoints. Preserve all independent chain histories and monetary rules. This amendment supersedes the development freeze of 6 December 2026; it authorises no live consensus change, production release or swap activation.
 
+## Binding amendment — mandatory alpha-first release policy (11 December 2026)
+
+Read [GS-REL-001 / GSH-12](../../standards/STAGED_RELEASE_ENGINEERING.md) before every modernisation or release handover. All seven currencies aim for production quality and pass through a reviewed public alpha before official production. Applicable production and activation gates remain binding; alpha safety and approval are separately defined. Consult [ERH-07](../ERH/STAGED_RELEASE_PLAYBOOK.md) for lessons and the operational checklist.
+
 ## Contents
 
 | Chapter | Subject | Authoritative source |
@@ -34,6 +38,7 @@ Uminta is the reference technological foundation for the resumed six independent
 | GSH-09 | Project identity and transparency | [Identity and research accuracy](../../standards/PROJECT_IDENTITY_TRANSPARENCY.md) |
 | GSH-10 | Common wallet presentation, localisation, historical cryptographic identity and other shared requirements | [Shared standards index](../../standards/README.md) |
 | GSH-11 | Quantum Shield and cryptographic resilience | [GS-SEC-001](../../standards/QUANTUM_SHIELD_CRYPTOGRAPHIC_RESILIENCE.md) |
+| GSH-12 | Mandatory alpha-first staged release engineering and community qualification | [GS-REL-001](../../standards/STAGED_RELEASE_ENGINEERING.md) |
 
 Chapter numbers are navigation identifiers, not replacements for existing
 standard IDs or gate numbers. Later dated approved amendments supersede
@@ -45,7 +50,7 @@ handbook and historical revision record remain unchanged.
 - Preserve each chain's history, genesis, ownership, monetary rules and
   recoverability unless an explicit separately qualified forward change is approved.
 - Require independent applicable G0–G8 and component-specific evidence.
-- Unknown or failed mandatory gates block release; N/A needs documented approval.
+- Unknown or failed mandatory gates block the applicable release stage; N/A needs documented approval. See GSH-12 for alpha scope; all applicable production gates remain mandatory for official production.
 - Module qualification is not integrated currency qualification; release and
   consensus activation are separate decisions.
 

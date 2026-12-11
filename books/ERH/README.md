@@ -6,7 +6,7 @@
 
 The ERH is the technical reference book: how the modular ecosystem is
 structured, how components relate and how engineers trace development,
-integration, operation and evidence. It serves all six independent
+integration, operation and evidence. It serves all seven independent
 currencies and their applicable supporting applications.
 
 The ERH is descriptive and evidence-linked. The [Golden Standard Handbook
@@ -23,6 +23,7 @@ rules, qualification, release and activation decisions.
 | ERH-04 | Node privacy, Tor, SOCKS5 and VPN operator guidance | [Node operator guide](../../standards/NODE_PRIVACY_TOR_SOCKS5.md) |
 | ERH-05 | Currency-specific architecture, historical continuity, checkpoints and qualification records | [Six currency engineering records](../../coins/README.md) |
 | ERH-06 | Test evidence, checksums, audit trail and sign-off templates | [Evidence and checksums](../../evidence/README.md) |
+| ERH-07 | Staged release playbook, Uminta lessons and reusable checklist | [Release playbook](STAGED_RELEASE_PLAYBOOK.md) |
 
 ## Technical reference roadmap
 

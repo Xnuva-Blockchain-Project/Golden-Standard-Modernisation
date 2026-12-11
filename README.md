@@ -13,6 +13,10 @@ requirement. Existing source paths, document identifiers, historical records
 and evidence links remain valid. Both books live in this repository; each
 chapter is linked to its single maintained source.
 
+## Current release policy — 11 December 2026
+
+All seven currencies, including Uminta and Numoneta, follow [GSH-12 / GS-REL-001](standards/STAGED_RELEASE_ENGINEERING.md): aim for production quality, publish a reviewed alpha first, then qualify official production. Read [ERH-07 — release playbook](books/ERH/STAGED_RELEASE_PLAYBOOK.md) at each release handover. Uminta alpha is published; Aurzola then Numoneta are next priorities, followed by Denzuve, Duprezo, Sestovi and Asveru. This supersedes conflicting historical sequencing below without changing consensus or activating swaps.
+
 ## Roman heritage rebranding decision — 25 November 2026
 
 | Existing network | Selected future identity | Roman denomination |

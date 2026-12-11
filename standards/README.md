@@ -6,6 +6,10 @@ and evidence navigation, see [Book II — Engineering Reference Handbook (ERH)](
 
 This area defines universal release gates for every coin, miner, wallet, node, and treasury integration. It is independent of any one consensus implementation.
 
+## Mandatory staged release engineering
+
+Adopted 2026-12-11: [GS-REL-001 / GSH-12](STAGED_RELEASE_ENGINEERING.md) mandates alpha-first distribution and stage-specific review for all seven currencies; full production gates remain binding. [ERH-07](../books/ERH/STAGED_RELEASE_PLAYBOOK.md) records the Uminta lessons and practical checklist.
+
 ## Mandatory Quantum Shield and cryptographic resilience
 
 Adopted 2026-12-03: [GS-SEC-001 — Quantum Shield and cryptographic resilience](QUANTUM_SHIELD_CRYPTOGRAPHIC_RESILIENCE.md) establishes critical QS-01–QS-10 qualification requirements for all six currencies, beginning with Profundus. Shared post-quantum authentication, safe historical migration, independent per-currency qualification and accurate security disclosure are mandatory. No implementation PASS or mainnet activation is implied.
