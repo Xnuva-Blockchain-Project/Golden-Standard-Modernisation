@@ -4,7 +4,7 @@ Adopted: 29 November 2026. Status: mandatory engineering policy; not qualificati
 
 ## 1. Scope and precedence
 
-Apply to Aurzola (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ), Asveru (ASVR) and the separate prospective Numoneta (NUMT) revival.
+Apply to all seven currencies: Uminta (UMTA), Aurzola (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ), Asveru (ASVR) and Numoneta (NUMT).
 
 An applicable, independently qualified shared project module takes precedence over duplicate standalone implementations. The modular framework is the default architecture for new development, repairs and modernisation, not an optional convenience. Existing modern clients are not exempt.
 
@@ -64,6 +64,21 @@ Select new and affected tests using the actual change and dependency impact. Reu
 
 At handover, reconcile branch ancestry and outstanding work, preserve verified checkpoints and avoid destructive history changes. Continue from the furthest appropriate verified baseline; keep experimental branches isolated until integration is qualified.
 
-**Six independent currencies. One engineering standard. One modular philosophy.**
+## 7. Mandatory module-first preflight — 12 December 2026
+
+Before any new currency development, modernisation, maintenance or corrective batch:
+
+1. Consult the shared module register and independent module repositories. Inspect the reference client's dependency acquisition, build scripts, CMake integration, exact pins and evidence. A missing vendored path is not evidence that an independent module is absent.
+2. Use Uminta as the hybrid PoW/PoS reference and Aurzola as the pure PoW reference. Use Wallet-GUI for applicable hybrid presentation and Xnuva-PoW-GUI-Module for applicable pure PoW presentation. Never import donor consensus or monetary parameters merely to match the reference.
+3. Prefer direct integration of the reviewed pinned module to copying or rewriting shared functionality. Distinguish module-owned code from necessary native host adapters. Document any unavoidable duplication or incompatible interface, review it, and plan retirement of the exception.
+4. Maintain a per-consumer dependency manifest with repository, immutable revision, acquisition path, build target, interface contract, evidence references and differences. A module's presence is not proof it is linked or used.
+5. Correct reusable defects centrally where applicable; review the shared change, pin the resulting revision and assess each affected consumer. No automatic live upgrades or unilateral consensus changes.
+6. Inherit applicable executed evidence for unchanged qualified source and relevant dependencies/configuration. Focus new testing on modified code, adapters, historical compatibility, new integration boundaries and required release gates. Do not repeat entire qualification programmes without a documented technical or mandatory-gate reason.
+7. Reuse shared packaging and localisation. Retain modernised coin artwork; where missing, temporarily use the shared Uminta splash layout with correct currency identity and dynamic version, deferring bespoke artwork until before production release.
+8. Record module preflight and exceptions at each handover and independent review. Do not declare integration complete from source commits alone; verify the actual build and applicable operational gates.
+
+This amendment preserves all existing Golden Standard requirements, including independent review, historical continuity, operational evidence and explicit release/activation approvals. It does not itself qualify a module or authorise a release.
+
+**Seven independent currencies. One engineering standard. One modular philosophy.**
 
 **Reliability first. Release second.**
