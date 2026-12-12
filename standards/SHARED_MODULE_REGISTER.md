@@ -4,11 +4,11 @@
 This is a maintained engineering inventory, not a normative standard.
 Its companion GSH policy remains GS-MOD-001.
 
-**Baseline: 2 December 2026. Scope: 17 shared engineering modules in 17 independent repositories (M01–M03 verified).**
+**Baseline: 2 December 2026 (MOD-01–17). Updated 12 December 2026: MOD-18–19 GUI repositories verified to exist; exact consumer pins and evidence to be reconciled. Current register: 19 core/build module repositories.**
 
 Companion register to [GS-MOD-001](MODULAR_FIRST_ENGINEERING.md).
-Applies to Aurzola (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ),
-Asveru (ASVR) and Numoneta (NUMT, separate revival). Applicability varies
+Applies to Uminta (UMTA), Aurzola (AUZV), Denzuve (DZUV), Duprezo (DPZE), Sestovi (SEZQ),
+Asveru (ASVR) and Numoneta (NUMT). Applicability varies
 by currency. The register does not authorize consensus changes, issuance
 changes, releases or live activation.
 
@@ -76,6 +76,17 @@ it is not a fresh build in the destination repositories or a qualification of
 new dependency wiring in any currency. MOD-10 depends on MOD-09 and MOD-16
 on MOD-14. Pinning and per-consumer integration remain outstanding.
 
+## GUI modules — MOD-18–19 (12 December 2026)
+
+| ID | Independent repository | Responsibility | Reference consumer |
+|---|---|---|---|
+| MOD-18 | [Wallet-GUI](https://github.com/Xnuva-Blockchain-Project/Wallet-GUI) | Shared hybrid wallet GUI components | [Uminta Qt build integration](https://github.com/Xnuva-Blockchain-Project/Uminta/blob/main/core/src/qt/CMakeLists.txt) |
+| MOD-19 | [Xnuva-PoW-GUI-Module](https://github.com/Xnuva-Blockchain-Project/Xnuva-PoW-GUI-Module) | Shared pure PoW GUI components | Aurzola (exact pin and integration evidence to reconcile) |
+
+Repository existence verified. Uminta's Qt build explicitly includes the Wallet-GUI module at the externally acquired modules/wallet-gui path and invokes xnuva_add_wallet_gui. A missing vendored copy is not a missing module. Exact dependency pins, acquisition workflows, interface coverage and applicable qualification evidence must be recorded before adoption. No blanket PASS is asserted.
+
+For future development and maintenance, consult GS-MOD-001 section 7 before implementing overlapping functionality. This register is not permission to alter historical consensus or remove native host adapters.
+
 ## Evidence and limits
 
 Aurzola Profundus R3Q integrated baseline
@@ -112,4 +123,4 @@ application projects (ExchangeTrade, Mercator, Passantum, EZHScan, etc.),
 the Golden Standard handbook or the Market Value Engine (separate ecosystem
 service). Internal Quantum Shield subcomponents and identity helpers are
 not additional independently registered modules. The count is a dated
-inventory, not a ceiling or a claim that all 17 are production-ready.
+inventory, not a ceiling or a claim that all 19 are production-ready.
